@@ -1,6 +1,6 @@
 # MediaMetaKit
 
-[![CI](https://github.com/example/MediaMetaKit/actions/workflows/ci.yml/badge.svg)](https://github.com/example/MediaMetaKit/actions/workflows/ci.yml)
+[![CI](https://github.com/korefs/MediaMetaKit/actions/workflows/ci.yml/badge.svg)](https://github.com/korefs/MediaMetaKit/actions/workflows/ci.yml)
 
 A .NET toolkit for parsing, normalizing and searching media catalogs from M3U, Xtream-like APIs and custom sources.
 
